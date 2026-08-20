@@ -1,0 +1,3 @@
+- insert:
+    - id: qps-calc
+      name: 'dsh-qps-calc'
